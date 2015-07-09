@@ -1,0 +1,106 @@
+**Objective:** 
+Recipegram is a photo-integrated, recipe-building app that lets people create their own recipes by adding their photos as visual cues in demonstrative cooking instructions. Visual cues of their recipes make the followers easy to understand and reproduce those recipes. 
+
+
+**Audience:**
+Food lovers (foodies), home cooks, food bloggers, food stylists, and culinarians are the audience that I expect who would use my app. One circumstance during the day that the audience will use my app is after dinner.
+
+
+**Experience:**
+My customers will choose to use it because many foodies enjoy creating their own recipes. My app will help them to develop professional-looking recipes quickly and easily and keep themselves organized in preparation. They may share their recipes with others by posting them in food websites, such as Epicurious and Foodily. They will be very happy to see nice-looking recipes in the sites popular for foodies. 
+
+
+**List of Apps for Inspiration:**
+
+1. Pinterest
+2. Recipe Gallery
+3. RecipePad
+4. SnapRecipes
+5. My Recipe Book
+
+
+**Technical:**
+
+1) External Services: 
+
+I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, etc. Additionally, I will incorporate other APIs that will make any new functions be efficient, such as calorie calculations and sharing recipes in food websites. 
+
+
+2) Screens:
+
+* The “Recipes” Screen will show the users their own updated recipes. 
+
+* The “New Recipe” Screen from the “+” button shows the user a blank recipe view with no photos and text. First, on top of the title, the user can add the photo of their complete dish and give the name of it. Second, he/she will add a photo of the organized ingredients, select the “Add Ingredients” text field to add ingredients directly from the “Search Ingredients” Screen, and add both times for preparation and cooking. Third, he/she will type the step-by-step instructions and upload the taken photo from the Photo Library as a visual cue on the right-hand side of the text. Then, he/she may share his/her recipe with others by selecting the food website and posting them. Finally, the user presses the "Share Recipe" button to post.
+
+* The “Search Ingredients” Screen shows a table of ingredients in alphabetical order. 
+
+* The “Chosen Recipe” Screen occurs when the user taps any recipe table cell and goes directly to his/her updated recipe, which was already posted in the past times. 
+
+* The "Search Foodie" Screen will show the list of everyday home cooks, food stylists, food bloggers, and culinarians that the user will start to follow. 
+
+* The "Likes" Screen shows the table of various users and followers to like the users' recipes.
+
+* The "Profile" Screen shows the user's profile with images and list of recipes.
+
+
+3) Views/ViewControllers/Classes:
+
+* Views: RecipesList, Profile,  FollowerSearchTableViewCell
+
+* ViewControllers: FilterViewController, RecipeViewController, ProfileViewController, SearchIngredientViewController, SearchFollowersViewController
+
+* Models: Recipe
+
+* PhotoTaking: PhotoTakingHelper
+
+* Helpers: ErrorHandling, ParseLoginHelper, ParseHelper
+
+
+4) Data Models:
+
+* User
+  * username
+  * password
+  * list of photos
+  * list of recipes
+
+* Photo
+  * user 
+  * image file/path
+  * text
+
+* Recipe
+  * photo file
+  * instructions 
+  * amount of calories
+ 
+
+**MVP Milestones**
+
+Week 3: 
+- Create iPhone wireframe visual storyboards for RecipeGram 
+- Make UIViewControllers in Xcode Main Storyboard
+- Create Xcode folders for Views, ViewControllers, Models and create Swift files in these folders 
+- Create Data Models for User, Photo, and Recipe in Parse
+
+Week 4: 
+- Start coding for Models, Views, ViewControllers, and other Swift files
+- Create a table of websites to share recipes
+- Write basic instructions for new users
+- Add basic instructions to display first time app is launched
+- Readjust the design, in case of changes
+- Keep on testing on the running app
+
+Week 5: 
+- Create other filters?
+- Add the function of calorie calculation
+- Add Facebook Login
+- Keep on testing on the running app
+
+Week 6:
+- Test with new users 
+- Readjust the issues of the app
+- Keep on testing on the running app
+
+Week 7:
+-  Ship my app
