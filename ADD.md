@@ -13,10 +13,12 @@ My customers will choose to use it because many foodies enjoy creating their own
 **List of Apps for Inspiration:**
 
 1. Pinterest
-2. Recipe Gallery
-3. RecipePad
-4. SnapRecipes
-5. My Recipe Book
+2. Instagram
+3. Recipes
+4. Recipe Gallery
+5. RecipePad
+6. SnapRecipes
+7. My Recipe Book
 
 
 **Technical:**
