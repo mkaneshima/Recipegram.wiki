@@ -32,7 +32,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 * The “Recipes” Screen will show the users their own updated recipes. 
 
-* The “New Recipe” Screen from the “+” button shows the user a blank recipe view with no photos and text. First, on top of the title, the user can add the photo of their complete dish and give the name of it. Second, he/she will add a photo of the organized ingredients, select the “Add Ingredients” text field to add ingredients directly from the “Search Ingredients” Screen, and add both times for preparation and cooking. Third, he/she will type the step-by-step instructions and upload the taken photo from the Photo Library as a visual cue on the right-hand side of the text. Then, he/she may share his/her recipe with others by selecting the food website and posting them. Finally, the user presses the "Share Recipe" button to post.
+* The “New Recipe” Screen represents a blank recipe view page with no photos and text. It will appear after the user is done with the "Camera" screen. First, on top of the title, the user can add the photo of their complete dish and give the name of it. Second, he/she will add a photo of the organized ingredients, select the “Add Ingredients” text field to add ingredients directly from the “Search Ingredients” Screen, and add both times for preparation and cooking. Third, he/she will type the step-by-step instructions and upload the taken photo from the Photo Library as a visual cue on the right-hand side of the text. Then, he/she may share his/her recipe with others by selecting either the food website or the social media app and posting them. Finally, the user presses the "Share Recipe" button to post.
 
 * The “Search Ingredients” Screen shows a table of ingredients in alphabetical order. 
 
@@ -44,14 +44,18 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 * The "Profile" Screen shows the user's profile with images and list of recipes.
 
-* The "Camera" Screen takes the photos of their dishes, ingredients, and cooking techniques and saves them in the Photo Library.
+* The "Camera" Screen takes the photos of their dishes, ingredients, and cooking techniques and saves them in the Photo Library. When the user taps the "Camera" button, the popup will appear with the title "Create New Recipe with Photo from: " and two buttons: "Camera" and "Photo Library."
+
+* The "Login" Screen tells the user to login with either the Recipegram account, social-media (Facebook, Pinterest, or Instagram). If the user does not have the Recipegram account, he/she taps the "Create Account" button and the "Create Recipegram Account" Screen pops up.
+
+* The "Create Recipegram Account" Screen shows the user to create their own Recipegram username and password.
 
 
 3) Views/ViewControllers/Classes:
 
-* Views: RecipesList, Profile,  FollowerSearchTableViewCell
+* Views: RecipesList, Profile,  FollowerSearchTableViewCell, LikesTableViewCell
 
-* ViewControllers: FilterViewController, RecipeViewController, ProfileViewController, SearchIngredientViewController, SearchFollowersViewController
+* ViewControllers: FilterViewController, RecipeViewController, ProfileViewController, SearchIngredientViewController, SearchFollowersViewController, PhotoTakingViewController, UIPhotoPickerViewController, LikesViewController, ChosenRecipeViewController, NewRecipeViewController, LoginViewController, CreateAccountViewController
 
 * Models: Recipe
 
@@ -94,18 +98,20 @@ Week 4:
 - Write basic instructions for new users
 - Add basic instructions to display first time app is launched
 - In case of changes, readjust the design and coding of the app
-- Keep on testing on the running app
+- Readjust any app design changes while testing the app
 
 Week 5: 
 - Create other filters?
 - Add the function of calorie calculation
-- Add Facebook Login
+- Add Recipegram Account settings
+- Add Facebook, Pinterest, or Instagram logins
 - Keep on testing on the running app
 
 Week 6:
 - Test with new users 
-- Readjust the issues of the app
+- Fix the issues of the app
 - Keep on testing on the running app
 
 Week 7:
--  Ship my app
+- Fix the issues of the app, just in case.
+- Ship my app
