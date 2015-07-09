@@ -42,6 +42,8 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 * The "Profile" Screen shows the user's profile with images and list of recipes.
 
+* The "Camera" Screen takes the photos of their dishes, ingredients, and cooking techniques and saves them in the Photo Library.
+
 
 3) Views/ViewControllers/Classes:
 
@@ -71,6 +73,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 * Recipe
   * photo file
+  * recipe title
   * instructions 
   * amount of calories
  
@@ -85,10 +88,10 @@ Week 3:
 
 Week 4: 
 - Start coding for Models, Views, ViewControllers, and other Swift files
-- Create a table of websites to share recipes
+- Search for websites and social media apps to share recipes
 - Write basic instructions for new users
 - Add basic instructions to display first time app is launched
-- Readjust the design, in case of changes
+- In case of changes, readjust the design and coding of the app
 - Keep on testing on the running app
 
 Week 5: 
