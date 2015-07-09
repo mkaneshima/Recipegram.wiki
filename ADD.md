@@ -1,16 +1,16 @@
-**Objective:** 
+## Objective
 Recipegram is a photo-integrated, recipe-building app that lets people create their own recipes by adding their photos as visual cues in demonstrative cooking instructions. Visual cues of their recipes make the followers easy to understand and reproduce those recipes. 
 
 
-**Audience:**
+## Audience
 Food lovers (foodies), home cooks, food bloggers, food stylists, and culinarians are the audience that I expect who would use my app. One circumstance during the day that the audience will use my app is after dinner.
 
 
-**Experience:**
+## Experience
 My customers will choose to use it because many foodies enjoy creating their own recipes. My app will help them to develop professional-looking recipes quickly and easily and keep themselves organized in preparation. They may share their recipes with others by posting them in food websites, such as Epicurious and Foodily. They will be very happy to see nice-looking recipes in the sites popular for foodies. 
 
 
-**List of Apps for Inspiration:**
+**List of Apps for Inspiration**
 
 1. Pinterest
 2. Instagram
@@ -21,14 +21,14 @@ My customers will choose to use it because many foodies enjoy creating their own
 7. My Recipe Book
 
 
-**Technical:**
+## Technical
 
-1) External Services: 
+### 1) External Services 
 
 I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, etc. Additionally, I will incorporate other APIs that will make any new functions be efficient, such as calorie calculations and sharing recipes in food websites. 
 
 
-2) Screens:
+### 2) Screens
 
 * The “Recipes” Screen will show the users their own updated recipes. 
 
@@ -46,16 +46,14 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 * The "Camera" Screen takes the photos of their dishes, ingredients, and cooking techniques and saves them in the Photo Library. When the user taps the "Camera" button, the popup will appear with the title "Create New Recipe with Photo from: " and two buttons: "Camera" and "Photo Library."
 
-* The "Login" Screen tells the user to login with either the Recipegram account, social-media (Facebook, Pinterest, or Instagram). If the user does not have the Recipegram account, he/she taps the "Create Account" button and the "Create Recipegram Account" Screen pops up.
-
-* The "Create Recipegram Account" Screen shows the user to create their own Recipegram username and password.
+* The "Login" Screen tells the user to login with a Facebook account.
 
 
-3) Views/ViewControllers/Classes:
+### 3) Views/ViewControllers/Classes
 
 * Views: RecipesList, Profile,  FollowerSearchTableViewCell, LikesTableViewCell
 
-* ViewControllers: FilterViewController, RecipeViewController, ProfileViewController, SearchIngredientViewController, SearchFollowersViewController, PhotoTakingViewController, UIPhotoPickerViewController, LikesViewController, ChosenRecipeViewController, NewRecipeViewController, LoginViewController, CreateAccountViewController
+* ViewControllers: FilterViewController, RecipeViewController, ProfileViewController, SearchIngredientViewController, SearchFollowersViewController, PhotoTakingViewController, UIPhotoPickerViewController, LikesViewController, ChosenRecipeViewController, NewRecipeViewController, LoginViewController
 
 * Models: Recipe
 
@@ -64,7 +62,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 * Helpers: ErrorHandling, ParseLoginHelper, ParseHelper
 
 
-4) Data Models:
+### 4) Data Models
 
 * User
   * username
@@ -84,7 +82,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
   * amount of calories
  
 
-**MVP Milestones**
+## MVP Milestones
 
 Week 3: 
 - Create iPhone wireframe visual storyboards for RecipeGram 
