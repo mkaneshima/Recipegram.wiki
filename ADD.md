@@ -69,8 +69,8 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 * User
   * username
   * password
-  * list of photos
-  * list of recipes
+  * array of Photos
+  * array of Recipes
 
 * Photo
   * user 
@@ -78,8 +78,8 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
   * text
 
 * Recipe
-  * photo file
-  * recipe title
+  * Photo pointer
+  * title
   * instructions 
   * amount of calories
  
@@ -94,7 +94,7 @@ Week 3:
 
 Week 4: 
 - Start coding for Models, Views, ViewControllers, and other Swift files
-- Search for websites and social media apps to share recipes
+- Search for 1-2 food websites (Epicurious.com & Foodily, for example) to share recipes
 - Write basic instructions for new users
 - Add basic instructions to display first time app is launched
 - In case of changes, readjust the design and coding of the app
@@ -103,8 +103,9 @@ Week 4:
 Week 5: 
 - Create other filters?
 - Add the function of calorie calculation
-- Add Recipegram Account settings
-- Add Facebook, Pinterest, or Instagram logins
+- Add the recipe to Parse
+- Add the photo to Parse
+- Add Facebook login
 - Keep on testing on the running app
 
 Week 6:
