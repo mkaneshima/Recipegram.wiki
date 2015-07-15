@@ -103,15 +103,16 @@ Week 3:
 - Create Data Models for User, Photo, and Recipe in Parse
 
 Week 4: 
-- Start coding for Models, Views, ViewControllers, and other Swift files
+- Create ViewControllers and Views for Models, Views, ViewControllers, and other Swift files
 - Search for 1-2 food websites (Epicurious.com & Foodily, for example) to share recipes
+- Make segues and implement functionalities for the features.
 - Write basic instructions for new users
 - Add basic instructions to display first time app is launched
 - In case of changes, readjust the design and coding of the app
 - Readjust any app design changes while testing the app
 
 Week 5: 
-- Create other filters?
+- Create other filters
 - Add the function of calorie calculation
 - Add the recipe to Parse
 - Add the photo to Parse
