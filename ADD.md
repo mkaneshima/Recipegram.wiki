@@ -94,17 +94,14 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 Week 3: 
 - Create iPhone wireframe visual storyboards for RecipeGram 
-- Build UI Design on Xcode
 - Create Data Models for User, Photo, and Recipe in Parse
 - Choose which 2 specific features (ViewControllers) to implement on the Tab Bar Controller
 - Create different functionalities aside from SideChef app
-- Research for any recipe API (i.e. Yummly) and recipe-posting websites examples
 
 Week 4: 
-- Search for 1-2 food websites (Epicurious.com & Foodily, for example) to share recipes
+- Build UI Design on Xcode
+- Research for any recipe API (i.e. Yummly) and recipe-posting websites (i.e. Foodily)
 - Make segues and implement functionalities for the features
-- Write basic instructions for new users
-- Add basic instructions to display first time app is launched
 - In case of changes, readjust the design and coding of the app
 - Readjust any app design changes while testing the app
 
@@ -114,6 +111,8 @@ Week 5:
 - Add the recipe to Parse
 - Add the photo to Parse
 - Add Facebook login
+- Write basic instructions for new users
+- Add basic instructions to display first time app is launched
 - Keep on testing on the running app
 
 Week 6:
