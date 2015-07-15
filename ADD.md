@@ -98,8 +98,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 Week 3: 
 - Create iPhone wireframe visual storyboards for RecipeGram 
-- Make UIViewControllers in Xcode Main Storyboard
-- Create Xcode folders for Views, ViewControllers, Models and create Swift files in these folders 
+- Build UI Design on Xcode
 - Create Data Models for User, Photo, and Recipe in Parse
 
 Week 4: 
