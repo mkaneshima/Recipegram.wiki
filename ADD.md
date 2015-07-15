@@ -52,13 +52,9 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 * The "Search Foodie" Screen will show the list of everyday home cooks, food stylists, food bloggers, and culinarians that the user will start to follow. 
 
-* The "Likes" Screen shows the table of various users and followers to like the users' recipes.
-
 * The "Profile" Screen shows the user's profile with images and list of recipes.
 
 * The "Camera" Screen takes the photos of their dishes, ingredients, and cooking techniques and saves them in the Photo Library. When the user taps the "Camera" button, the popup will appear with the title "Create New Recipe with Photo from: " and two buttons: "Camera" and "Photo Library."
-
-* The "Login" Screen tells the user to login with a Facebook account.
 
 
 ### 3) Views/ViewControllers/Classes
@@ -100,11 +96,13 @@ Week 3:
 - Create iPhone wireframe visual storyboards for RecipeGram 
 - Build UI Design on Xcode
 - Create Data Models for User, Photo, and Recipe in Parse
+- Choose which 2 specific features (ViewControllers) to implement on the Tab Bar Controller
+- Create different functionalities aside from SideChef app
+- Research for any recipe API (i.e. Yummly) and recipe-posting websites examples
 
 Week 4: 
-- Create ViewControllers and Views for Models, Views, ViewControllers, and other Swift files
 - Search for 1-2 food websites (Epicurious.com & Foodily, for example) to share recipes
-- Make segues and implement functionalities for the features.
+- Make segues and implement functionalities for the features
 - Write basic instructions for new users
 - Add basic instructions to display first time app is launched
 - In case of changes, readjust the design and coding of the app
@@ -124,5 +122,5 @@ Week 6:
 - Keep on testing on the running app
 
 Week 7:
-- Fix the issues of the app, just in case.
+- Fix the issues of the app, just in case
 - Ship my app
