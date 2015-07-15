@@ -35,7 +35,6 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 * The “New Recipe” Screen represents a blank recipe view page with no photos and text. It will appear after the user is done with the "Camera" screen. 
 
 
-
    * First, on top of the title, the user gives a title of the recipe underneath the taken photo, add the times for preparation and cooking, and give a "Difficulty" level from the dropdown menu. 
 
    * Second, he/she will go to the "Ingredients" section, upload a photo of the organized ingredients, tap the “Add Ingredients” text field, add ingredients directly from the “Search Ingredients” Screen, and type the amount of the ingredients. The calorie function will calculate the amount of calories from each ingredient and totals them as a result of that dish.
@@ -44,13 +43,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
    * Then, he/she may share his/her recipe with others by selecting either the food website or the social media app and posting them. Finally, the user presses the "Share Recipe" button to post.
 
-
-
-* The “Search Ingredients” Screen shows a table of ingredients in alphabetical order. 
-
 * The “Chosen Recipe” Screen occurs when the user taps any recipe table cell and goes directly to his/her updated recipe, which was already posted in the past times. 
-
-* The "Search Foodie" Screen will show the list of everyday home cooks, food stylists, food bloggers, and culinarians that the user will start to follow. 
 
 * The "Profile" Screen shows the user's profile with images and list of recipes.
 
