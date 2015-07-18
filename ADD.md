@@ -7,18 +7,19 @@ Food lovers (foodies), home cooks, food bloggers, food stylists, and culinarians
 
 
 ## Experience
-My customers will choose to use it because many foodies enjoy creating their own recipes. My app will help them to develop professional-looking recipes quickly and easily and keep themselves organized in preparation. They may share their recipes with others by posting them in food websites, such as Epicurious and Foodily. They will be very happy to see nice-looking recipes in the sites popular for foodies. 
+My customers will choose to use it because many foodies enjoy creating their own recipes. My app will help them to develop professional-looking recipes quickly and easily and keep themselves organized in preparation. They may share their recipes with others by posting them in food websites, such as Yummly and Foodily. They will be very happy to see nice-looking recipes in the sites popular for foodies. 
 
 
 **List of Apps for Inspiration**
 
 1. Pinterest
-2. Instagram
-3. Recipes
-4. Recipe Gallery
-5. RecipePad
-6. SnapRecipes
-7. My Recipe Book
+2. SideChef
+3. Instagram
+4. Recipes
+5. Recipe Gallery
+6. RecipePad
+7. SnapRecipes
+8. My Recipe Book
 
 
 ## Technical
