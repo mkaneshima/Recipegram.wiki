@@ -53,9 +53,9 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 ### 3) Views/ViewControllers/Classes
 
-* Views: RecipesList, Profile,  FollowerSearchTableViewCell, LikesTableViewCell
+* Views: RecipesList, Profile, IngredientsTableViewCell, DirectionsTableViewCell
 
-* ViewControllers: FilterViewController, RecipeViewController, ProfileViewController, SearchIngredientViewController, SearchFollowersViewController, PhotoTakingViewController, UIPhotoPickerViewController, LikesViewController, ChosenRecipeViewController, NewRecipeViewController, LoginViewController
+* ViewControllers: (FilterViewController?), RecipeViewController, ProfileViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, (LoginViewController?)
 
 * Models: Recipe
 
@@ -69,19 +69,20 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 * User
   * username
   * password
-  * array of Photos
-  * array of Recipes
-
-* Photo
+ 
+* Photo?
   * user 
   * image file/path
   * text
 
 * Recipe
-  * Photo pointer
-  * title
+  * Photo (imageFile) pointer
+  * recipeTitle
+  * servings
+  * prepTime
+  * cookTime
+  * skillLevel
   * instructions 
-  * amount of calories
  
 
 ## MVP Milestones
@@ -92,28 +93,23 @@ Week 3:
 - Choose which 2 specific features (ViewControllers) to implement on the Tab Bar Controller
 - Create different functionalities aside from SideChef app
 
-Week 4: 
+Weeks 4 & 5: 
 - Build UI Design on Xcode
-- Research for any recipe API (i.e. Yummly) and recipe-posting websites (i.e. Foodily)
 - Make segues and implement functionalities for the features
-- In case of changes, readjust the design and coding of the app
-- Readjust any app design changes while testing the app
+- Create new features for NewRecipeViewController and ProfileViewController
+- Add recipe titles, skill levels, prep & cook times, direction photos, and directions in Parse
 
-Week 5: 
-- Create other filters
-- Add the function of calorie calculation
-- Add the recipe to Parse
-- Add the photo to Parse
+
+Week 6: 
 - Add Facebook login
-- Write basic instructions for new users
-- Add basic instructions to display first time app is launched
-- Keep on testing on the running app
-
-Week 6:
-- Test with new users 
-- Fix the issues of the app
-- Keep on testing on the running app
+- Research for any recipe API (i.e. Yummly) and recipe-posting websites (i.e. Foodily)
+- Create "Share" function 
+- Write basic instructions for new users and display first-time app is launched
 
 Week 7:
+- Test with new users 
+- Fix the issues of the app
+
+Week 8:
 - Fix the issues of the app, just in case
 - Ship my app
