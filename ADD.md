@@ -88,17 +88,22 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 ## MVP Milestones
 
 Week 3: 
-- Create iPhone wireframe visual storyboards for RecipeGram 
-- Create Data Models for User, Photo, and Recipe in Parse
-- Choose which 2 specific features (ViewControllers) to implement on the Tab Bar Controller
-- Create different functionalities aside from SideChef app
+- Create iPhone wireframe visual storyboards for RecipeGram - (2 hours)
+- Create Data Models for User, Like, and Recipe in Parse - (30 minutes)
+- Choose which 2 specific features (ViewControllers) to implement on the Tab Bar Controller - (1 minute)
+- Create different functionalities aside from SideChef app - (20 minutes)
 
-Weeks 4 & 5: 
-- Build UI Design on Xcode
-- Make segues and implement functionalities for the features
-- Create new features for NewRecipeViewController and ProfileViewController
-- Add recipe titles, skill levels, prep & cook times, direction photos, and directions in Parse
+Week 4: 
+- Start building UI Design on Xcode by utilizing Makestagram template project (1 week)
+- Make segues and implement functionalities for the features (10 minutes)
+- Create new features for NewRecipeViewController and ChosenViewController on TabBarController (2 minutes)
+- Coding for the selected photo in RecipeViewController to appear (30 minutes)
 
+Week 5:
+- Finish UI Design on Xcode - (4 days)
+- Add recipe titles, skill levels, prep & cook times, direction photos, and directions in Parse (5 minutes)
+- Add few more features and created DirectionsViewController (20 minutes)
+- 
 
 Week 6: 
 - Add Facebook login
