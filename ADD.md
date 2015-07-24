@@ -53,9 +53,9 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 
 ### 3) Views/ViewControllers/Classes
 
-* Views: RecipesList, Profile, IngredientsTableViewCell, DirectionsTableViewCell
+* Views: RecipeTimeline
 
-* ViewControllers: (FilterViewController?), RecipeViewController, ProfileViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, (LoginViewController?)
+* ViewControllers: (FilterViewController?), RecipeViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, (LoginViewController?)
 
 * Models: Recipe
 
