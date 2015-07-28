@@ -26,7 +26,7 @@ My customers will choose to use it because many foodies enjoy creating their own
 
 ### 1) External Services 
 
-I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, etc. Additionally, I will incorporate other APIs that will make any new functions be efficient, such as calorie calculations and sharing recipes in food websites. 
+I may use the same APIs from Makestagram, such as DateTools and Parse.
 
 
 ### 2) Screens
@@ -49,13 +49,16 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 * The "Camera" Screen takes the photos of their dishes, ingredients, and cooking techniques and saves them in the Photo Library. When the user taps the "Camera" button, the popup will appear with the title "Create New Recipe with Photo from: " and two buttons: "Camera" and "Photo Library."
 
 
-### 3) Views/ViewControllers/Classes
-
-* Views: RecipeTimeline
-
-* ViewControllers: (FilterViewController?), RecipeViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, (LoginViewController?)
+### 3) Views/ViewControllers/Models/Classes
 
 * Models: Recipe
+
+* Views: 
+   * RecipeTimeline: RecipeTableViewCell & RecipeSectionHeaderView
+   * Directions: DirectionsTableViewCell
+   * UpdatedDirections: UpdatedDirectionsTableViewCell 
+
+* ViewControllers: (FilterViewController?), RecipeViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, DirectionsViewController
 
 * PhotoTaking: PhotoTakingHelper
 
@@ -67,11 +70,6 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
 * User
   * username
   * password
- 
-* Photo?
-  * user 
-  * image file/path
-  * text
 
 * Recipe
   * Photo (imageFile) pointer
@@ -80,7 +78,7 @@ I may use the same APIs from Makestagram, such as DateTools, Parse, Facebook, et
   * prepTime
   * cookTime
   * skillLevel
-  * instructions 
+  * directions 
  
 
 ## MVP Milestones
@@ -102,11 +100,11 @@ Week 5:
 
 
 Week 6: 
-- Make segues and implement functionalities for the features (10 minutes)
-- Finished UI Design on Xcode - (3 weeks)
-- Add Facebook login
-- Research for any recipe API (i.e. Yummly) and recipe-posting websites (i.e. Foodily)
-- Create "Share" function 
+- **Done:** Make segues and implement functionalities for the features (10 minutes)
+- **Done:** Finished UI Design on Xcode - (3 weeks)
+- Add Facebook login - changed
+- Research for any recipe API (i.e. Yummly) and recipe-posting websites (i.e. Foodily) - changed.
+- Create "Share" function - Do this
 - Write basic instructions for new users and display first-time app is launched
 
 Week 7:
