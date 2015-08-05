@@ -54,11 +54,11 @@ I may use the same APIs from Makestagram, such as DateTools and Parse.
 * Models: Recipe
 
 * Views: 
-   * RecipeTimeline: RecipeTableViewCell & RecipeSectionHeaderView
+   * RecipeTimeline: RecipeTableViewCell 
    * Directions: DirectionsTableViewCell
    * UpdatedDirections: UpdatedDirectionsTableViewCell 
 
-* ViewControllers: (FilterViewController?), RecipeViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, DirectionsViewController
+* ViewControllers: RecipeViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, DirectionsViewController
 
 * PhotoTaking: PhotoTakingHelper
 
@@ -73,12 +73,15 @@ I may use the same APIs from Makestagram, such as DateTools and Parse.
 
 * Recipe
   * Photo (imageFile) pointer
-  * recipeTitle
+  * recipeTitles
   * servings
   * prepTime
   * cookTime
   * skillLevel
-  * directions 
+  * ingredientsImages
+  * ingredientsText
+  * directionsImages
+  * directionsText
  
 
 ## MVP Milestones
@@ -86,7 +89,6 @@ I may use the same APIs from Makestagram, such as DateTools and Parse.
 Week 3: 
 - **Done:** Create iPhone wireframe visual storyboards for RecipeGram - (2 hours)
 - **Done:** Create Data Models for User, Like, and Recipe in Parse - (30 minutes)
-- **Done:** Choose which 2 specific features (ViewControllers) to implement on the Tab Bar Controller - (1 minute)
 - **Done:** Create different functionalities aside from SideChef app - (20 minutes)
 
 Week 4: 
@@ -102,7 +104,6 @@ Week 6:
 - **Done:** Make segues and implement functionalities for the features (10 minutes)
 - **Done:** Finished UI Design on Xcode (3 weeks)
 - **Done:** Fix constraints in ScrollView (5 days) 
-- 
 
 Week 7:
 - **Done:** Add few more features and created DirectionsViewController (2 weeks)
