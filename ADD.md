@@ -99,15 +99,15 @@ Week 4:
 Week 5:
 - **Done:** Add recipe titles, skill levels, prep & cook times, direction photos, and directions in Parse (5 minutes)
 
-
 Week 6: 
 - **Done:** Make segues and implement functionalities for the features (10 minutes)
 - **Done:** Finished UI Design on Xcode (3 weeks)
 - **Done:** Fix constraints in ScrollView (5 days) 
 
 Week 7:
-- **Done:** Add few more features and created DirectionsViewController (2 weeks)
-- Create UpdatedDirectionsViewController (3 days)
+- **Done:** Add few more features/functionalities in DirectionsViewController (2 weeks)
+- **Done:** Implement the functionality for getting the text and image in UpdatedDirectionsTableViewCell from ChosenRecipeViewController (2 days)
+- Get rid of the Login Screen 
 - Test with new users
 - Write basic instructions for new users and display first-time app is launched 
 - Fix the issues of the app
