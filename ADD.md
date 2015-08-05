@@ -96,19 +96,19 @@ Week 4:
 
 Week 5:
 - **Done:** Add recipe titles, skill levels, prep & cook times, direction photos, and directions in Parse (5 minutes)
-- **Done:** Add few more features and created DirectionsViewController (20 minutes)
 
 
 Week 6: 
 - **Done:** Make segues and implement functionalities for the features (10 minutes)
-- **Done:** Finished UI Design on Xcode - (3 weeks)
-- Add Facebook login - changed
-- Research for any recipe API (i.e. Yummly) and recipe-posting websites (i.e. Foodily) - changed.
-- Create "Share" function - Do this
-- Write basic instructions for new users and display first-time app is launched
+- **Done:** Finished UI Design on Xcode (3 weeks)
+- **Done:** Fix constraints in ScrollView (5 days) 
+- 
 
 Week 7:
-- Test with new users 
+- **Done:** Add few more features and created DirectionsViewController (2 weeks)
+- Create UpdatedDirectionsViewController (3 days)
+- Test with new users
+- Write basic instructions for new users and display first-time app is launched 
 - Fix the issues of the app
 
 Week 8:
