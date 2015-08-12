@@ -58,7 +58,7 @@ I may use the same APIs from Makestagram, such as DateTools and Parse.
    * Directions: DirectionsTableViewCell
    * UpdatedDirections: UpdatedDirectionsTableViewCell 
 
-* ViewControllers: RecipeViewController, PhotoTakingViewController, ChosenRecipeViewController, NewRecipeViewController, DirectionsViewController
+* ViewControllers: RecipeViewController, ChosenRecipeViewController, NewRecipeViewController, DirectionsViewController
 
 * PhotoTaking: PhotoTakingHelper
 
@@ -107,11 +107,11 @@ Week 6:
 Week 7:
 - **Done:** Add few more features/functionalities in DirectionsViewController (2 weeks)
 - **Done:** Implement the functionality for getting the text and image in UpdatedDirectionsTableViewCell from ChosenRecipeViewController (2 days)
-- Get rid of the Login Screen 
-- Test with new users
-- Write basic instructions for new users and display first-time app is launched 
-- Fix the issues of the app
+- **Done:** Get rid of the Login Screen 
+- **Done:** Test with new users
+- **Done:** Write basic instructions for new users and display first-time app is launched 
+- **Done:** Fix the issues of the app
 
 Week 8:
-- Fix the issues of the app, just in case
+- **Done:** Fix the issues of the app, just in case
 - Ship my app
